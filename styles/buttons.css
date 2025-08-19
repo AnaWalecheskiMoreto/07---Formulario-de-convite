@@ -20,8 +20,8 @@
 }
 
 .tipo .btn {
-  padding: 10px 16px;
-  justify-content: space-around;
+  padding: 12px 45px;
+  justify-content: center;
   margin-bottom: 0;
   display: flex;
   align-items: center;
@@ -29,8 +29,8 @@
   cursor:pointer;
   transition: all 0.3s linear;
   background-repeat: no-repeat;
-  background-position: 12px center;
-  min-width: 140px;
+  background-position: 20px center;
+  max-width: 160px;
 }
 
 .endereco .tipo .btn-presencial {
@@ -52,7 +52,7 @@
   & {
     background-image: url(../assets/icons/building-2.svg);
     background-repeat: no-repeat;
-    background-position: 12px center;
+    background-position: 20px center;
   }
 }
 
@@ -66,7 +66,7 @@
   & {
     background-image: url(../assets/icons/video.svg);
     background-repeat: no-repeat;
-    background-position: 12px center;
+    background-position: 20px center;
   }
 }
 

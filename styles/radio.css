@@ -1,0 +1,86 @@
+label + .radio-wrapper {
+    margin-top: 4px;
+}
+
+.radio-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(28px, 12px));
+    gap: 32px;
+}
+
+.radio-inner {
+    border: 4px solid transparent;
+    background-color: var(--shape-button);
+    border-radius: 100%;
+    display: grid;
+    justify-items: center;
+    gap: .5rem;
+    padding: 18px;
+
+    position: relative;
+
+    & input, & input:focus, & input:hover {
+        all: unset;
+        position: absolute;
+        inset: 0;
+        border: 3px solid transparent;
+    }
+
+    .radio-image {
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        top: .25rem;
+        left: .25rem;
+    }
+
+    &:hover, &:focus-within {
+        background-color: var(--shape-hover);
+        outline: 3px solid transparent;
+    }
+
+    &:has(:checked){
+        outline: 3px solid var(--brand-light);
+    }
+}
+
+.radio-inner-2 {
+    border: 4px solid transparent;
+    background-color: var(--shape-button);
+    border-radius: 8px;
+    display: grid;
+    justify-items: center;
+    width:fit-content;
+    padding: 4px;
+
+    position: relative;
+
+    & input, & input:focus, & input:hover {
+        all: unset;
+        position: absolute;
+        inset: 0;
+        border: 3px solid transparent;
+    }
+
+    .radio-image {
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        top: .25rem;
+        left: .25rem;
+    }
+
+    & img {
+        border-radius: 4px;
+        width: 126px;
+    }
+
+    &:hover, &:focus-within {
+        background-color: var(--shape-hover);
+        outline: 3px solid transparent;
+    }
+
+    &:has(:checked){
+        outline: 3px solid var(--brand-light);
+    }
+}

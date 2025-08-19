@@ -1,6 +1,6 @@
-form {
+/* form {
     margin-top: 24px;
-}
+} */
 
 fieldset {
     border: none;
@@ -29,5 +29,6 @@ fieldset + fieldset {
   display: flex;
   flex-direction: column;
 }
+
 
 

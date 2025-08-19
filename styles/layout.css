@@ -1,7 +1,6 @@
 #app {
     display: grid;
     grid-template-columns: 38.8% 61.0%;
-
     height: 100vh;
     overflow: hidden;
 }
@@ -34,6 +33,7 @@ aside {
     justify-content: flex-start;
     color: var(--text-heading);
     gap: 12px;
+    margin-bottom: 24px;
 }
 
 .header {

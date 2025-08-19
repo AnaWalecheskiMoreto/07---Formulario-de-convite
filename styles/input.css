@@ -79,3 +79,7 @@ input {
     flex-direction: column;
     flex: 1;
 }
+
+.descricao {
+    margin-bottom: 48px;
+}
