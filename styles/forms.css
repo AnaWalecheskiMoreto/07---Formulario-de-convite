@@ -1,0 +1,33 @@
+form {
+    margin-top: 24px;
+}
+
+fieldset {
+    border: none;
+    display: grid;
+}
+
+fieldset + fieldset {
+    margin-top: 16px;
+
+}
+
+.actions-wrapper {
+    margin-top: 3rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.field-grid .input-wrapper,
+.field-grid .tipo-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+

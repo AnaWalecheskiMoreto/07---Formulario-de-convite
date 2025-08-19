@@ -1,0 +1,72 @@
+.endereco {
+  border: 0;
+  padding: 0;
+  margin-top: 16px;
+}
+
+
+.endereco .tipo {
+    display: flex; 
+    max-width: 100%;
+    gap: 8px;
+    padding: 4px;
+    background-color: var(--input-base);
+    border-radius: 12px;
+    border: 1px solid var(--input-stroke);
+}
+
+.endereco .tipo input[type="radio"] {
+  display: none;
+}
+
+.tipo .btn {
+  padding: 10px 16px;
+  justify-content: space-around;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  cursor:pointer;
+  transition: all 0.3s linear;
+  background-repeat: no-repeat;
+  background-position: 12px center;
+  min-width: 140px;
+}
+
+.endereco .tipo .btn-presencial {
+  background-image: url("../assets/icons/building-disabled.svg");
+  
+}
+
+.endereco .tipo .btn-online {
+  background-image: url("../assets/icons/video-disabled.svg");  
+}
+
+.endereco .tipo input[type="radio"]:checked + .btn-presencial {
+   
+  background: var(--shape-button);
+  color: var(--text-heading);
+  font-weight: 500;
+ 
+
+  & {
+    background-image: url(../assets/icons/building-2.svg);
+    background-repeat: no-repeat;
+    background-position: 12px center;
+  }
+}
+
+.endereco .tipo input[type="radio"]:checked + .btn-online {
+   
+  background: var(--shape-button);
+  color: var(--text-heading);
+  font-weight: 500;
+ 
+
+  & {
+    background-image: url(../assets/icons/video.svg);
+    background-repeat: no-repeat;
+    background-position: 12px center;
+  }
+}
+

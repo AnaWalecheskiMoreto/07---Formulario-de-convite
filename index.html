@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+    <title>Formulario de convite</title>
+</head>
+<body>
+    <div id="app">
+        <aside>
+            <div class="asside-container">
+                <img src="assets/images/logo (1).svg" alt="">
+                <p style="color: var(--text-heading);">Crie um convite digital para o seu evento</p>
+            </div>
+        </aside>
+
+        <main>
+            <div class="header">
+                <h1>Crie seu convite</h1>
+            </div>
+            <div class="icone-e-h2">
+                <img src="assets/icons/calendar.svg" alt="">
+                 <h2>
+                    Sobre o evento
+                </h2>
+            </div>
+
+            <form method="post" enctype="multipart/form-data">
+                <fieldset class="titulo">
+                    <div class="input-wrapper">
+                        <label for="title">Título</label>
+                        <input type="text" name="title" id="title" placeholder="Nome do evento">
+                    </div>
+                </fieldset>
+
+                <fieldset class="data">
+                    <div class="flex">
+                        <div class="input-wrapper flex-2">
+                            <label for="inicio">Inicio</label>
+                            <input type="datetime-local" name="inicio" id="inicio">
+                        </div>
+                        <div class="input-wrapper flex-1">
+                            <label for="inicio">Fim</label>
+                            <input type="datetime-local" name="fim" id="fim">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="endereco flex">
+                        <div class="flex-2">
+                            <label for="tipo">Tipo</label>
+                            <div class="tipo">
+                                <input type="radio" id="presencial" name="tipo" checked>
+                                <label for="presencial" class="btn btn-presencial">
+                                    Presencial
+                                </label>
+
+                                <input type="radio" id="online" name="tipo">
+                                <label for="online" class="btn btn-online">
+                                    Online
+                                </label>
+                            </div>
+                        </div>
+                        <div class="input-wrapper flex-1">
+                            <label for="local">Local</label>
+                            <input type="text" name="local" id="local" placeholder="Link ou Endereço">
+                        </div>
+                </fieldset>
+
+            </form>
+            
+        </main>
+
+
+        
+
+    </div>
+</body>
+</html>
