@@ -5,7 +5,7 @@ label + .radio-wrapper {
 .radio-wrapper {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(28px, 12px));
-    gap: 32px;
+    gap: 28px;
 }
 
 .radio-inner {
@@ -44,16 +44,33 @@ label + .radio-wrapper {
     }
 }
 
+
+.radio-wrapper-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 2rem));
+    align-self: stretch;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
 .radio-inner-2 {
     border: 4px solid transparent;
+    outline: 1px solid var(--input-stroke);
     background-color: var(--shape-button);
     border-radius: 8px;
     display: grid;
+    justify-content: center;
     justify-items: center;
-    width:fit-content;
-    padding: 4px;
+    width: 140px;
+    height: 103px;
+    padding: 0px 4px;
 
     position: relative;
+
+    & label {
+        padding-top: 8px;
+    }
 
     & input, & input:focus, & input:hover {
         all: unset;
@@ -78,6 +95,7 @@ label + .radio-wrapper {
     &:hover, &:focus-within {
         background-color: var(--shape-hover);
         outline: 3px solid transparent;
+        outline: 1px solid var(--input-stroke);
     }
 
     &:has(:checked){

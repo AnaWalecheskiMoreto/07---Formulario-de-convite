@@ -70,3 +70,28 @@
   }
 }
 
+.salvar {
+  margin-top: 48px;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: var(--body-md);
+  font-weight: 500;
+  color: white;
+  padding: 4px 20px;
+  height: 48px;
+  border-radius: .5rem;
+  background-color: var(--brand-dark);
+  cursor: pointer;
+  margin-left: auto;
+  border-color: var(--brand-dark);
+
+  &:hover, &:focus {
+    background-color: var(--brand-mid);
+    outline: .25rem solid transparent;
+  } 
+}
+

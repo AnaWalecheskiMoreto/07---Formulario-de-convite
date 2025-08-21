@@ -39,3 +39,8 @@ aside {
 .header {
     margin-bottom: 40px;
 }
+
+hr {
+    margin: 48px 0px;
+    border: 1px solid var(--input-stroke);
+}

@@ -30,5 +30,8 @@ fieldset + fieldset {
   flex-direction: column;
 }
 
+.dados .nome{
+  margin-bottom: 16px;
+}
 
 

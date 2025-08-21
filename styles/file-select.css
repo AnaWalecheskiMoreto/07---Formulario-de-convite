@@ -1,0 +1,42 @@
+.file-select {
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+
+.file-select span {
+    font: var(--body-md);
+}
+
+
+.file-select input[type="file"] {
+  display: none;
+}
+
+.custom-file-upload {
+  display: inline-flex;
+  font: var(--body-sm);
+  font-weight: 500;
+  align-items: center;
+  gap: 8px;
+  background-color: #2d2f33;
+  color: #fff;
+  padding: 10px 12px;
+  width: 119px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.custom-file-upload:hover {
+  background-color: #3a3d42;
+}
+
+.custom-file-upload .icon {
+  width: 16px;
+  height: 16px;
+}
+
+#file-name {
+  margin-left: 10px;
+  font-size: 14px;
+  color: #9ca3af; /* cinzinha do exemplo */
+}
